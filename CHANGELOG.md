@@ -1,5 +1,17 @@
 # 更新日志
 
+## 2026-11-30：《看懂 AI 写的网站》第十章上线
+
+**改了什么**：新增 `/posts/20261130121000/`（L9 交互框架——React 与 Svelte 为什么会出现在 Astro 中，`seriesOrder: 10`，封面沿用本书章头图）；`scripts/series-smoke.mjs` 的 MEMBERS 加入该章、判据基线 124 → 129。
+
+**为什么这么定**：沿第九章的移植口径——书稿 H1 转成 frontmatter 标题，正文自「本章导读」起原样保留，只由 Prettier 做格式化；文集成员仍从 frontmatter 派生，`src/data/series.ts` 不改。
+
+**实测证据（2026-11-30，Windows 11 / Node 26.13.1 / pnpm 10.26.2）**：`pnpm build` **162 页**（OG 35/35，KaTeX 163 页 0 处旧类名，pagefind 30 页 52366 词）；`pnpm smoke:series` 对本地 preview **129 项、失败 0 项**（成员页文案已显示「第 X / 11 章」，侧栏窗口末条为 `20261130121000`）；正文结构 13 个 H2、37 个 H3、8 个 mermaid 与书稿一致。
+
+**怎么验证的**：`pnpm check` + `pnpm build` + `pnpm smoke:series`；`pnpm done`（prettier、astro check、全部纯 node 单测、计数/版本/行尾守卫）。
+
+**踩坑**：`ops_read_files` 分页在页边界会重复上一行（992 行的书稿读出 994 行），必须按 `line` 号去重后再拼接，否则正文会插入重复段落。
+
 ## 2026-11-26：补齐「有毒的羊」友链图标缓存
 
 新增友链时漏提交 favicon 及缓存清单条目，导致 [Pages 构建](https://github.com/CaiYan12/caiyan12.github.io/actions/runs/45741973640) 在 `test:friend-icons` 中退出。已从对方站点的源码仓库取回官网 favicon，并补入 `public/friend-icons/` 和 `src/constants/friend-icons.json`。本地运行 `node --test scripts/fetch-friend-icons.test.mjs`，全部通过。

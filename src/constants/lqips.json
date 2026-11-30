@@ -922,5 +922,33 @@
 	"public:images/bg/pexels-8561543.webp": {
 		"g": "454c4b4e585637312a",
 		"bytes": 270618
+	},
+	"public:images/posts/20261130121000/webapp-vibe-coding-ch10-cover.jpg": {
+		"g": "424959182030111622",
+		"bytes": 65221
+	},
+	"public:images/bg/pexels-20208915.webp": {
+		"g": "0e0a110f0b11211217",
+		"bytes": 144472
+	},
+	"public:images/bg/pexels-28406822.webp": {
+		"g": "0c1b23091c2a161d1e",
+		"bytes": 251472
+	},
+	"public:images/bg/pexels-29123790.webp": {
+		"g": "05486f084a72232a2e",
+		"bytes": 307420
+	},
+	"public:images/bg/pexels-33803472.webp": {
+		"g": "1e22321d1e282a2019",
+		"bytes": 264356
+	},
+	"public:images/bg/pexels-33803475.webp": {
+		"g": "16181d17161a343c3c",
+		"bytes": 406994
+	},
+	"public:images/bg/pexels-40323235.webp": {
+		"g": "0a5161094855071f26",
+		"bytes": 358740
 	}
 }
