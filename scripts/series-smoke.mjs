@@ -90,9 +90,11 @@ import { makeHarness } from "./lib/smoke-harness.mjs";
 // 2026-11-15：侧栏文集目录改为相邻窗口四条，每个文集多一条「末篇窗口」判据（+2）。
 // + 5 条 = 第十章（20261130121000，L9 交互框架）并入本书（2026-11-30）：成员数 12 → 13，
 // 组内相邻判据 +1、成员场景判据按 MEMBERS 循环 +4，故净 +5（124 → 129）。
-const EXPECTED_CHECKS = 129;
+// + 5 条 = 第十一章（20261201145000，L10 功能组件）并入本书（2026-12-01）：成员数 13 → 14，
+// 组内相邻判据 +1、成员场景判据按 MEMBERS 循环 +4，故净 +5（129 → 134）。
+const EXPECTED_CHECKS = 134;
 
-// 组成员与序号：与 src/data/series.ts 及十篇文章的 frontmatter 同批核对。
+// 组成员与序号：与 src/data/series.ts 及十一篇文章的 frontmatter 同批核对。
 // 增删文集成员/章节必须同步这里，否则相邻 href 判据会整段失真。
 const MEMBERS = {
 	"webapp-vibe-coding": [
@@ -107,6 +109,7 @@ const MEMBERS = {
 		"20261027151827",
 		"20261114224258",
 		"20261130121000",
+		"20261201145000",
 	],
 	"matt-pocock": ["20260919135000", "20261006110122"],
 };
@@ -115,7 +118,7 @@ const ALL_MEMBERS = Object.values(MEMBERS).flat();
 // 非成员样本必须是**公开**文章：20260728000000 虽是置顶帖，但 private:true 会被
 // getSortedPosts 的 isPublicPost 剔出时间线，拿它验证「非成员页不出现文集 UI」
 // 天然为真，咬不住「公开非成员被误加文集 UI」。20260927082016 实测 private:false、
-// draft:false、series:none，且紧邻本书十一章（第〇–第十章）在时间线上的位置——它改造前的「下一篇（右）」
+// draft:false、series:none，且紧邻本书十二章（第〇–第十一章）在时间线上的位置——它改造前的「下一篇（右）」
 // 正指向第〇章，故还能顺带咬住「非成员导航跳过整块」。
 const NON_MEMBER = "20260927082016";
 // 实测该非成员序列里它更早的一篇（它是最新的非成员，故 next 恒为 null）。

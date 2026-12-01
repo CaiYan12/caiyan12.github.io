@@ -1,5 +1,17 @@
 # 更新日志
 
+## 2026-12-01：《看懂 AI 写的网站》第十一章上线
+
+**改了什么**：新增 `/posts/20261201145000/`（L10 功能组件——现代网站如何借助第三方库扩展能力，`seriesOrder: 11`，封面沿用本书章头图）；`scripts/series-smoke.mjs` 的 MEMBERS 加入该章、判据基线 129 → 134。
+
+**为什么这么定**：沿第九章、第十章的移植口径——书稿 H1 转成 frontmatter 标题，正文自「本章导读」起原样保留，只由 Prettier 做格式化；文集成员仍从 frontmatter 派生，`src/data/series.ts` 不改。
+
+**实测证据（2026-12-01，Windows 11 / Node 26.13.1 / pnpm 10.26.2）**：`pnpm build` **165 页**（OG 36/36，KaTeX 166 页 0 处旧类名，pagefind 31 页 55321 词）；`pnpm smoke:series` 对本地 preview **134 项、失败 0 项**（新章为末章，页面显示「第 11 / 12 章」，收尾行走「序号 === 总数 − 1」）；正文结构 16 个 H2、53 个 H3、10 个 mermaid 与书稿一致。
+
+**怎么验证的**：`pnpm check` + `pnpm build` + `pnpm smoke:series`；`pnpm done`（prettier、astro check、全部纯 node 单测、计数/版本/行尾守卫）。迁移前后另做结构对拍：69 个 `##`/`###` 标题、32 个围栏、7 行表格逐项相等。
+
+**踩坑**：① 烟测 PASS 行里的序号标签是 `${i}/${ids.length - 1}`（末位下标，不是成员总数），12 章时打出来是「0/11」，别照它判断成员数——要判定章数看页面里的「第 11 / 12 章」或 MEMBERS 本身；② 这次用 `ops_copy` 整份复制书稿再用一次 `ops_edit_file` 换取 frontmatter，没有再把 118 KB 正文分页搬进上下文，第十章那种「`ops_read_files` 页边界重复一行」的坑自然消失。
+
 ## 2026-11-30：《看懂 AI 写的网站》第十章上线
 
 **改了什么**：新增 `/posts/20261130121000/`（L9 交互框架——React 与 Svelte 为什么会出现在 Astro 中，`seriesOrder: 10`，封面沿用本书章头图）；`scripts/series-smoke.mjs` 的 MEMBERS 加入该章、判据基线 124 → 129。
