@@ -1,6 +1,6 @@
 {
 	"schemaVersion": 1,
-	"generatedAt": "2026-11-02T08:34:16.407Z",
+	"generatedAt": "2026-12-11T12:42:14.414Z",
 	"login": "CaiYan12",
 	"pinnedRepositories": [
 		"CaiYan12/caiyan12.github.io",
@@ -9,12 +9,52 @@
 	],
 	"repositories": [
 		{
+			"name": "shop-backend",
+			"nameWithOwner": "CaiYan12/shop-backend",
+			"description": "电商商品列表及详情页 · 课程大作业后端",
+			"url": "https://github.com/CaiYan12/shop-backend",
+			"homepageUrl": null,
+			"primaryLanguage": "TypeScript",
+			"topics": [],
+			"createdAt": "2026-11-16T12:59:11Z"
+		},
+		{
+			"name": "shop-frontend",
+			"nameWithOwner": "CaiYan12/shop-frontend",
+			"description": "电商商品列表及详情页 · 课程大作业前端",
+			"url": "https://github.com/CaiYan12/shop-frontend",
+			"homepageUrl": null,
+			"primaryLanguage": "JavaScript",
+			"topics": [],
+			"createdAt": "2026-11-16T12:59:04Z"
+		},
+		{
+			"name": "dsh-tray-restart",
+			"nameWithOwner": "CaiYan12/dsh-tray-restart",
+			"description": "DSH tray restart plugin",
+			"url": "https://github.com/CaiYan12/dsh-tray-restart",
+			"homepageUrl": null,
+			"primaryLanguage": "JavaScript",
+			"topics": [],
+			"createdAt": "2026-11-14T07:04:15Z"
+		},
+		{
+			"name": "nice-books",
+			"nameWithOwner": "CaiYan12/nice-books",
+			"description": "Nice Books · 每日好书",
+			"url": "https://github.com/CaiYan12/nice-books",
+			"homepageUrl": "https://caiyan12.github.io/nice-books/",
+			"primaryLanguage": "JavaScript",
+			"topics": [],
+			"createdAt": "2026-11-13T00:25:29Z"
+		},
+		{
 			"name": "ai-news",
 			"nameWithOwner": "CaiYan12/ai-news",
 			"description": "AI 日报阅读器：独立维护的 React 静态阅读项目，默认订阅橘鸦AI早报。",
 			"url": "https://github.com/CaiYan12/ai-news",
 			"homepageUrl": "https://caiyan12.github.io/ai-news/",
-			"primaryLanguage": "TypeScript",
+			"primaryLanguage": "CSS",
 			"topics": [],
 			"createdAt": "2026-10-28T07:08:41Z"
 		},
@@ -54,7 +94,7 @@
 			"description": "WindowsIt(CaiYan12) Public Static Blog",
 			"url": "https://github.com/CaiYan12/caiyan12.github.io",
 			"homepageUrl": "https://caiyan12.github.io/",
-			"primaryLanguage": "HTML",
+			"primaryLanguage": "JavaScript",
 			"topics": ["blog"],
 			"createdAt": "2026-08-31T07:10:28Z"
 		},
@@ -127,16 +167,6 @@
 			"primaryLanguage": "C++",
 			"topics": ["media", "player", "qt", "qt6"],
 			"createdAt": "2026-03-28T12:21:22Z"
-		},
-		{
-			"name": "my-astro-blog",
-			"nameWithOwner": "CaiYan12/my-astro-blog",
-			"description": "My \"Mizuki\" Astro Blog, build by model \"mizuki\"",
-			"url": "https://github.com/CaiYan12/my-astro-blog",
-			"homepageUrl": "https://my-astro-blog-flame.vercel.app",
-			"primaryLanguage": "Astro",
-			"topics": [],
-			"createdAt": "2025-12-26T11:35:07Z"
 		},
 		{
 			"name": "linear_sheet",
